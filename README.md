@@ -84,6 +84,21 @@ These will be added incrementally with proper validation:
 
 ---
 
+## 🌱 Interactive Frontend Prototype
+
+The repository also includes a mobile-first React + TypeScript + Vite prototype for exploring the MR. S farmer experience. It contains five demo areas: crop vision and remedies, voice-agent routing, weather and mandi prices, a tomato crop planner, and integrated livestock tools.
+
+**Prototype data notice:** Mock Mode is the default. Sample diagnoses, forecasts, mandi prices, agent responses, and nearby directories are illustrative UI data; they are not live model output or operational farm guidance. The optional Live API toggle expects a separately running FastAPI service at `http://localhost:8000/api/v1/analyze` during local development. A public deployment needs a public HTTPS API URL and appropriate CORS configuration.
+
+### Run the frontend locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite (typically `http://localhost:5173`). To create a production build, run `npm run build`; Vite writes static files to `dist/`.
+
 ## 🛠 Installation (Example)
 
 > This section will grow as the project evolves.
